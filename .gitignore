@@ -1,0 +1,66 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Logs
+*.log
+*.out
+*.err
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursorrules
+
+# Environment files
+.env
+.env.*
+*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / Dist
+build/
+dist/
+*.egg
+.eggs/
+*.manifest
+*.spec
+
+# Dataset & models
+raw_data/
+dataset/
+models/
+checkpoints/
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Kaggle config (you’ll place your Kaggle API key here)
+.kaggle/
+
+# Node (if later you add frontend build with React/Next)
+node_modules/
+*.tsbuildinfo
+
+# FastAPI / Uvicorn
+*.sqlite3
